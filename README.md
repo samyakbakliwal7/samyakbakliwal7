@@ -36,12 +36,5 @@
 | [**Papeer**](https://github.com/samyakbakliwal7/Papeer) | RAG-based research-paper peer-review assistant: a LangGraph pipeline with query routing, query rewriting, claim verification and a built-in evaluation pipeline (faithfulness, relevancy, precision, recall) |
 | [**ai-security**](https://github.com/samyakbakliwal7/ai-security) | Hands-on experiments with LLM security and guardrails |
 
-### 📊 GitHub stats
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=samyakbakliwal7&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samyakbakliwal7&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
 ---
 <p align="center"><i>Always learning, always building. Feel free to reach out!</i></p>
