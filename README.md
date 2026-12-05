@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Samyak 👋</h1>
-<h3 align="center">Software Engineer @ Wells Fargo · Exploring Cyber AI, Applied AI & LLMs</h3>
+<h3 align="center">Senior Specialty Software Engineer (AI) @ Wells Fargo · Exploring Cyber AI, Applied AI & LLMs</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/samyakbakliwal7"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
